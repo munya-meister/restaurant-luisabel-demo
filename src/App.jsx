@@ -3,12 +3,12 @@ import { ArrowRight, ShoppingBag, Menu as MenuIcon, X, Plus, Minus, Clock3, MapP
 
 const dishes = [
   { id: 1, name: 'Luisabel Signature Platter', category: 'Signature', price: 18, description: 'A generous selection of grilled favourites, seasonal sides and our house sauce.', image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85', tag: 'House favourite' },
-  { id: 2, name: 'Herb-Grilled Chicken', category: 'Mains', price: 14, description: 'Tender chicken marinated with garden herbs, citrus and a touch of spice.', image: 'https://images.unsplash.com/photo-153 poultry?auto=format&fit=crop&w=900&q=85', tag: 'Popular' },
+  { id: 2, name: 'Herb-Grilled Chicken', category: 'Mains', price: 14, description: 'Tender chicken marinated with garden herbs, citrus and a touch of spice.', image: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85', tag: 'Popular' },
   { id: 3, name: 'Slow-Cooked Beef', category: 'Mains', price: 17, description: 'Rich, slow-cooked beef served with comforting sides and fresh greens.', image: 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=900&q=85' },
   { id: 4, name: 'Garden Fresh Salad', category: 'Starters', price: 9, description: 'Crisp greens, ripe tomatoes, avocado and a bright house dressing.', image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85' },
   { id: 5, name: 'Golden Crispy Bites', category: 'Starters', price: 8, description: 'Crunchy, golden bites made for sharing, with a creamy dipping sauce.', image: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=900&q=85' },
   { id: 6, name: 'Decadent Chocolate Cake', category: 'Desserts', price: 7, description: 'A rich chocolate slice finished with a silky ganache.', image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85' },
-  { id: 7, name: 'Fresh Citrus Cooler', category: 'Drinks', price: 5, description: 'A refreshing blend of citrus, mint and sparkling goodness.', image: 'https://images.unsplash.com/photo-1513558161293-cраф?auto=format&fit=crop&w=900&q=85' },
+  { id: 7, name: 'Fresh Citrus Cooler', category: 'Drinks', price: 5, description: 'A refreshing blend of citrus, mint and sparkling goodness.', image: 'https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=900&q=85' },
   { id: 8, name: 'Creamy Passion Dessert', category: 'Desserts', price: 7, description: 'A light, creamy dessert with a bright passion fruit finish.', image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85' }
 ];
 const categories = ['All', 'Signature', 'Starters', 'Mains', 'Desserts', 'Drinks'];
