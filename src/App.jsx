@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import Admin from './Admin.jsx';
 import { ArrowRight, ShoppingBag, Menu as MenuIcon, X, Plus, Minus, Clock3, MapPin, Phone, Instagram, Facebook, Utensils, ChefHat, Heart } from 'lucide-react';
 
 const dishes = [
@@ -14,6 +15,7 @@ const dishes = [
 const categories = ['All', 'Signature', 'Starters', 'Mains', 'Desserts', 'Drinks'];
 
 export default function App() {
+  if (window.location.pathname === '/admin') return <Admin />;
   const [category, setCategory] = useState('All');
   const [cart, setCart] = useState([]);
   const [cartOpen, setCartOpen] = useState(false);
