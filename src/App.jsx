@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Admin from './Admin.jsx';
 import { ArrowRight, ShoppingBag, Menu as MenuIcon, X, Plus, Minus, Clock3, MapPin, Phone, Instagram, Facebook, Utensils, ChefHat } from 'lucide-react';
 
