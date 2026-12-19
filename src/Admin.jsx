@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowLeft, LogOut, RefreshCw, Plus, Package, ClipboardList } from 'lucide-react';
 import './admin.css';
 
